@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__laravel-boost__database-schema",
+      "Bash(test:*)",
+      "mcp__laravel-boost__application-info",
+      "mcp__laravel-boost__list-artisan-commands",
+      "Bash(php artisan make:migration:*)",
+      "Bash(export PATH=\"$PATH:/c/Users/USER/.config/herd/bin\")",
+      "Bash(php --version:*)",
+      "Bash(\"/c/Users/USER/.config/herd/bin/php.bat\" --version)",
+      "Bash(cmd.exe /c \"php --version\")",
+      "Bash(cmd.exe /c \"php artisan make:migration create_categories_table --no-interaction && php artisan make:migration create_suppliers_table --no-interaction && php artisan make:migration create_products_table --no-interaction && php artisan make:migration create_inventory_movements_table --no-interaction && php artisan make:migration create_purchase_orders_table --no-interaction && php artisan make:migration create_purchase_order_items_table --no-interaction && php artisan make:migration create_sales_table --no-interaction && php artisan make:migration create_sale_items_table --no-interaction\")",
+      "Bash(cmd.exe /c \"php artisan make:migration create_categories_table --no-interaction\")",
+      "Bash(cmd.exe /c \"php artisan make:migration create_categories_table --no-interaction 2>&1\")",
+      "Bash(cmd.exe /c \"cd C:\\\\\\\\Users\\\\\\\\USER\\\\\\\\dev\\\\\\\\nisonet\\\\\\\\shop && php artisan make:migration create_categories_table --no-interaction 2>&1\":*)",
+      "mcp__laravel-boost__tinker",
+      "Bash(cmd.exe /c \"cd /d C:\\\\Users\\\\USER\\\\dev\\\\nisonet\\\\shop && php artisan list --format=json 2>&1\")",
+      "Bash(powershell.exe -Command:*)",
+      "mcp__laravel-boost__search-docs",
+      "Bash(vendor/bin/pint:*)",
+      "Bash(php:*)"
+    ]
+  }
+}
