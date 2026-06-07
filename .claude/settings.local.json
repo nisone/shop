@@ -21,5 +21,9 @@
       "Bash(vendor/bin/pint:*)",
       "Bash(php:*)"
     ]
-  }
+  },
+  "enabledMcpjsonServers": [
+    "laravel-boost"
+  ],
+  "enableAllProjectMcpServers": true
 }
